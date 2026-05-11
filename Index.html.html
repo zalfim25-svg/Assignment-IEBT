@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>7 Wonders of the World</title>
+
+    <style>
+        body
+		{
+            font-family: Arial;
+            text-align: center;
+            margin: 0;
+			
+			background-image:url(images/W.jpg);
+			background-size:cover;
+			background-position:center;
+			background-repeat:no-repeat;
+			background-attachment:fixed;
+            
+			
+        }
+
+        h1{
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            margin: 0;
+        }
+
+        p{
+            font-size: 18px;
+        }
+
+        .box{
+            background-color: white;
+            width: 450px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 2px solid black;
+            animation: fadein 2s;
+        }
+
+        button{
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #34495e;
+        }
+
+
+        @keyframes fadein{
+            from{opacity: 0;}
+            to{opacity: 1;}
+        }
+		
+		
+    </style>
+</head>
+
+<body>
+
+<style>
+
+
+.slide{
+    position: relative;
+    animation: slide 2s;
+	
+	font-size: 24px;
+	font-weight: bold;
+	
+
+	
+}
+
+@keyframes slide{
+    from{
+        left: -200px;
+        opacity: 0;
+    }
+    to{
+        left: 0;
+        opacity: 1;
+    }
+}
+</style>
+
+
+<h1>The 7 Wonders of the World</h1>
+
+<p class="slide">Click "More Info" to learn more on Wikipedia</p>
+
+<div class="box">
+    <h2>Great Wall of China</h2>
+	
+	<img src="images/G.JPG" style="height:250px;width:400px;"><br>
+	
+    <p><b>Country:</b> China</p>
+    <p>A massive ancient defensive wall.</p>
+    <button onclick="go('https://en.wikipedia.org/wiki/Great_Wall_of_China')">More Info</button>
+</div>
+
+<div class="box">
+    <h2>Petra</h2>
+	
+	<img src="images/P.JPG" style="height:250px;width:400px;"><br>
+	
+    <p><b>Country:</b> Jordan</p>
+    <p>Ancient city carved into rock.</p>
+    <button onclick="go('https://en.wikipedia.org/wiki/Petra')">More Info</button>
+</div>
+
+<div class="box">
+    <h2>Christ the Redeemer</h2>
+	
+	<img src="images/C.JPG" style="height:250px;width:400px;"><br>
+	
+    <p><b>Country:</b> Brazil</p>
+    <p>Huge statue overlooking Rio.</p>
+    <button onclick="go('https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)')">More Info</button>
+</div>
+
+<div class="box">
+    <h2>Machu Picchu</h2>
+	
+	<img src="images/M.JPG" style="height:250px;width:400px;"><br>
+	
+    <p><b>Country:</b> Peru</p>
+    <p>Lost Incan city in mountains.</p>
+    <button onclick="go('https://en.wikipedia.org/wiki/Machu_Picchu')">More Info</button>
+</div>
+
+<div class="box">
+    <h2>Chichen Itza</h2>
+	
+	<img src="images/I.JPG" style="height:250px;width:400px;"><br>
+	
+    <p><b>Country:</b> Mexico</p>
+    <p>Famous Mayan pyramid site.</p>
+    <button onclick="go('https://en.wikipedia.org/wiki/Chichen_Itza')">More Info</button>
+</div>
+
+<div class="box">
+    <h2>Colosseum</h2>
+	
+	<img src="images/Co.JPG" style="height:250px;width:400px;"><br>
+	
+    <p><b>Country:</b> Italy</p>
+    <p>Ancient Roman amphitheatre.</p>
+    <button onclick="go('https://en.wikipedia.org/wiki/Colosseum')">More Info</button>
+</div>
+
+<div class="box">
+    <h2>Taj Mahal</h2>
+	
+	<img src="images/T.JPG" style="height:250px;width:400px;"><br>
+	
+    <p><b>Country:</b> India</p>
+    <p>White marble symbol of love.</p>
+    <button onclick="go('https://en.wikipedia.org/wiki/Taj_Mahal')">More Info</button>
+</div>
+
+<script>
+function go(link){
+    window.open(link, "_blank");
+}
+</script>
+
+<a href="About page.html">
+    <button>Go to About Page</button>
+</a>
+
+
+
+</body>
+</html>
